@@ -22,4 +22,4 @@ Needs an Android phone or tablet with a camera, microphone and speaker.
 
 This is a research preview developed at the Faculty of Computing, UMPSA, with Pusat Perkhidmatan Inklusif (PPI) UMPSA. It helps with everyday conversation and is not a replacement for certified BIM interpreters in court, medical or emergency settings.
 
-Sign data: BIM-SIGN research dataset, BIM Sign Bank (Persekutuan Orang Pekak Malaysia), MySign (Monash University Malaysia, CC BY-NC-SA 4.0). For academic, non-commercial use.
+Sign data: BIM-SIGN research dataset, BIM Sign Bank (Persekutuan Orang Pekak Malaysia), [MySign dataset](https://huggingface.co/datasets/mysigner/MySign) (CC BY-NC-SA 4.0). For academic, non-commercial use.
